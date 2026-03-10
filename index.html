@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A12Activator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="device-card">
+        <div class="phone">
+          <div class="phone-notch"></div>
+          <div class="phone-logo"></div>
+        </div>
+
+        <div class="dot" id="deviceDot"></div>
+        <p class="status red" id="deviceStatus">No Device</p>
+        <p class="small">Auto-refresh</p>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="header">
+        <div class="title-group">
+          <h1>0xA12Activator</h1>
+          <span class="version">v2.0 | iOS 17.0 – 26.2b1</span>
+        </div>
+
+        <div class="buttons">
+          <button class="top-btn">View Logs</button>
+          <button class="top-btn">[DEV OFF]</button>
+        </div>
+      </header>
+
+      <div class="tabs">
+        <button class="tab active">Bypass</button>
+        <button class="tab">Post-Activation Fixes</button>
+      </div>
+
+      <section class="layout">
+        <section class="content">
+          <div class="card info-card">
+            <h3>Device Info</h3>
+            <div class="card-line"></div>
+            <p class="center-text">No device detected via USB</p>
+          </div>
+
+          <div class="card">
+            <h3>Books GUID</h3>
+            <div class="card-line"></div>
+
+            <div class="input-row">
+              <input
+                type="text"
+                placeholder="Leave blank to auto-extract (triggers reboot)"
+              />
+              <button class="detect-btn">Auto-Detect</button>
+            </div>
+
+            <div class="action-buttons">
+              <button class="start">START BYPASS</button>
+              <button class="stop">STOP</button>
+            </div>
+
+            <div class="pipeline">
+              <p class="section-label">Pipeline</p>
+
+              <div class="steps">
+                <div class="step">
+                  <div class="circle"></div>
+                  <span>Detect</span>
+                </div>
+                <div class="step">
+                  <div class="circle"></div>
+                  <span>GUID</span>
+                </div>
+                <div class="step">
+                  <div class="circle"></div>
+                  <span>Fetch</span>
+                </div>
+                <div class="step">
+                  <div class="circle"></div>
+                  <span>Stage1</span>
+                </div>
+                <div class="step">
+                  <div class="circle"></div>
+                  <span>Stage2</span>
+                </div>
+                <div class="step">
+                  <div class="circle"></div>
+                  <span>Stage3</span>
+                </div>
+              </div>
+
+              <div class="progress-wrap">
+                <div class="progress-bar">
+                  <div class="progress-fill"></div>
+                </div>
+                <span class="progress-text">0%</span>
+              </div>
+
+              <div class="status-row">
+                <span>Status</span>
+                <span class="idle">Idle</span>
+              </div>
+
+              <div class="recent">
+                <p class="section-label">Recent Activity</p>
+                <div class="activity-box">Waiting for device...</div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
